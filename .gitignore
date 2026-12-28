@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/build.py
+!/verify.py
+!/LICENSE
+!/TESTING.md
